@@ -127,3 +127,4 @@ http://localhost:4173
 
 자세한 변환 근거는 `NOTICE.md`를 참고하세요.
 # dk2604-gemini-travel-planner-preview
+# dk2604-gemini-travel-planner-preview
