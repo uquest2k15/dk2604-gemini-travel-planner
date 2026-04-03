@@ -126,3 +126,4 @@ http://localhost:4173
 - `ko/76-travel-planner`
 
 자세한 변환 근거는 `NOTICE.md`를 참고하세요.
+# dk2604-gemini-travel-planner-preview
